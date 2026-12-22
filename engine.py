@@ -27,7 +27,7 @@ NOTIFY_ISSUE_TYPES = ("DetailScale", "ScaleAndDestination")
 
 # 震度コード -> 表示名
 SCALE_NAME = {10:"震度1",20:"震度2",30:"震度3",40:"震度4",
-              45:"震度5弱",46:"震度5強",50:"震度6弱",55:"震度6強",60:"震度7"}
+              45:"震度5弱",46:"震度5弱以上（推定）",50:"震度5強",55:"震度6弱",60:"震度6強",70:"震度7"}
 
 def scale_label(s):
     return SCALE_NAME.get(s, f"震度コード{s}")
